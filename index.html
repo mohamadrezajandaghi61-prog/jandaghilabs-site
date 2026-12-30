@@ -449,6 +449,52 @@ header .brand-logo {
       .timeline-svg { display: none; }
       .timeline-item { width: 100%; margin: 0 0 1.5rem 0 !important; }
     }
+    /* اصلاحات یک‌دست موبایل و جهت‌دهی متن */
+@media (max-width: 768px) {
+  header .brand-text,
+  header .brand-title,
+  header .logo-text {
+    display: none !important;
+  }
+
+  header a[href="#contact"],
+  header button,
+  header .btn {
+    white-space: nowrap !important;
+  }
+
+  .email-box,
+  .contact-email-box {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 8px !important;
+    max-width: 100% !important;
+    overflow: hidden !important;
+  }
+
+  .email-box a,
+  .contact-email-box a {
+    min-width: 0 !important;
+    overflow-x: auto !important;
+    white-space: nowrap !important;
+    font-size: clamp(0.75rem, 3.3vw, 0.92rem) !important;
+  }
+
+  .portfolio-card,
+  .project-card,
+  .card {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+    gap: 0.9rem !important;
+  }
+}
+
+.ltr-inline {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
   </style>
 </head>
 <body>
